@@ -13,3 +13,4 @@ El ESP32 permite controlar:
 - Comunicación con la computadora mediante USB.
 
 Aquí se almacenará el código fuente del ESP32 utilizado en el prototipo físico.
+Simulador de circuito https://wokwi.com/projects/481816355416515585
